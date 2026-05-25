@@ -1,0 +1,13 @@
+{
+  "name": "wa-make-bridge",
+  "version": "1.0.0",
+  "description": "WhatsApp webhook bridge to Make",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}
